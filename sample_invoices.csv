@@ -1,0 +1,51 @@
+invoice_number,client_name,client_email,amount,due_date,follow_up_count,payment_link,service_type
+INV-2026-001,Tata Consultancy Services,accounts.payable@tcs.co.in,245000,2026-05-13,0,https://pay.tci.in/INV-2026-001,Corporate Travel
+INV-2026-002,Mahindra & Mahindra Ltd,finance@mahindra.com,118500,2026-05-11,0,https://pay.tci.in/INV-2026-002,Fleet Management
+INV-2026-003,Sun Pharmaceutical Ind,payments@sunpharma.com,87000,2026-05-10,0,https://pay.tci.in/INV-2026-003,MICE Package
+INV-2026-004,Bajaj Auto Limited,accounts@bajaj.com,156000,2026-05-09,0,https://pay.tci.in/INV-2026-004,Leisure Travel
+INV-2026-005,Asian Paints Limited,finance@asianpaints.com,64500,2026-05-08,0,https://pay.tci.in/INV-2026-005,Hotel Booking
+INV-2026-006,Ultratech Cement Ltd,accounts@ultratechcement.com,185000,2026-05-12,0,https://pay.tci.in/INV-2026-006,Corporate Travel
+INV-2026-007,Tech Mahindra Limited,finance@techmahindra.com,214000,2026-05-07,0,https://pay.tci.in/INV-2026-007,Corporate Travel
+INV-2026-008,Cipla Limited,payments@cipla.com,143500,2026-05-12,0,https://pay.tci.in/INV-2026-008,MICE Package
+INV-2026-009,Titan Company Limited,accounts@titan.co.in,78000,2026-05-11,0,https://pay.tci.in/INV-2026-009,Hotel Booking
+INV-2026-010,Adani Ports & SEZ Ltd,finance@adaniports.com,292000,2026-05-08,0,https://pay.tci.in/INV-2026-010,Fleet Management
+INV-2026-011,Infosys Limited,accounts@infosys.com,382000,2026-05-06,1,https://pay.tci.in/INV-2026-011,Corporate Travel
+INV-2026-012,HCL Technologies Ltd,finance@hcltech.com,219000,2026-05-04,1,https://pay.tci.in/INV-2026-012,MICE Package
+INV-2026-013,Hero MotoCorp Limited,payments@heromotocorp.com,143500,2026-05-05,1,https://pay.tci.in/INV-2026-013,Destination Wedding
+INV-2026-014,Larsen & Toubro Ltd,accounts@lntecc.com,497000,2026-05-02,1,https://pay.tci.in/INV-2026-014,Inbound Tourism
+INV-2026-015,Dabur India Limited,finance@dabur.com,78000,2026-05-03,1,https://pay.tci.in/INV-2026-015,Hotel Booking
+INV-2026-016,JSW Steel Limited,finance@jsw.in,387000,2026-05-05,1,https://pay.tci.in/INV-2026-016,Inbound Tourism
+INV-2026-017,Marico Limited,accounts@marico.com,96500,2026-05-04,1,https://pay.tci.in/INV-2026-017,Hotel Booking
+INV-2026-018,Vedanta Limited,finance@vedanta.com,412000,2026-05-03,1,https://pay.tci.in/INV-2026-018,Corporate Travel
+INV-2026-019,Apollo Hospitals Ltd,payments@apollohospitals.com,167000,2026-05-01,1,https://pay.tci.in/INV-2026-019,MICE Package
+INV-2026-020,Havells India Limited,accounts@havells.com,128500,2026-04-30,1,https://pay.tci.in/INV-2026-020,Fleet Management
+INV-2026-021,Wipro Limited,accounts@wipro.com,267500,2026-04-29,2,https://pay.tci.in/INV-2026-021,Corporate Travel
+INV-2026-022,HDFC Bank Limited,finance@hdfcbank.com,189000,2026-04-27,2,https://pay.tci.in/INV-2026-022,MICE Package
+INV-2026-023,ITC Limited,payments@itcportal.com,342000,2026-04-25,2,https://pay.tci.in/INV-2026-023,Leisure Travel
+INV-2026-024,Godrej Industries Ltd,accounts@godrej.com,112500,2026-04-28,2,https://pay.tci.in/INV-2026-024,Hotel Booking
+INV-2026-025,Maruti Suzuki India,finance@marutisuzuki.com,456000,2026-04-26,2,https://pay.tci.in/INV-2026-025,Fleet Management
+INV-2026-026,Tata Steel Limited,finance@tatasteel.com,523000,2026-04-29,2,https://pay.tci.in/INV-2026-026,Corporate Travel
+INV-2026-027,Nestle India Limited,accounts@nestle.in,187500,2026-04-27,2,https://pay.tci.in/INV-2026-027,MICE Package
+INV-2026-028,Britannia Industries,payments@britannia.co.in,134000,2026-04-25,2,https://pay.tci.in/INV-2026-028,Hotel Booking
+INV-2026-029,Colgate Palmolive India,finance@colgate.com,89000,2026-04-24,2,https://pay.tci.in/INV-2026-029,Leisure Travel
+INV-2026-030,Pidilite Industries Ltd,accounts@pidilite.com,276000,2026-04-23,2,https://pay.tci.in/INV-2026-030,Corporate Travel
+INV-2026-031,Reliance Industries Ltd,accounts@ril.com,785000,2026-04-22,3,https://pay.tci.in/INV-2026-031,Corporate Travel
+INV-2026-032,Tata Motors Limited,finance@tatamotors.com,534500,2026-04-19,3,https://pay.tci.in/INV-2026-032,MICE Package
+INV-2026-033,Hindustan Unilever Ltd,payments@hul.com,298000,2026-04-20,3,https://pay.tci.in/INV-2026-033,Inbound Tourism
+INV-2026-034,Coal India Limited,accounts@coalindia.in,167500,2026-04-17,3,https://pay.tci.in/INV-2026-034,Leisure Travel
+INV-2026-035,Dr Reddys Laboratories,finance@drreddys.com,321000,2026-04-16,3,https://pay.tci.in/INV-2026-035,Hotel Booking
+INV-2026-036,Hindalco Industries Ltd,finance@hindalco.com,467000,2026-04-20,3,https://pay.tci.in/INV-2026-036,Corporate Travel
+INV-2026-037,Max Healthcare Ltd,payments@maxhealthcare.in,213500,2026-04-18,3,https://pay.tci.in/INV-2026-037,MICE Package
+INV-2026-038,Grasim Industries Ltd,accounts@grasim.com,345000,2026-04-16,3,https://pay.tci.in/INV-2026-038,Inbound Tourism
+INV-2026-039,Fortis Healthcare Ltd,finance@fortishealthcare.com,178000,2026-04-15,3,https://pay.tci.in/INV-2026-039,Destination Wedding
+INV-2026-040,InterGlobe Aviation Ltd,accounts@goindigo.in,689500,2026-04-14,3,https://pay.tci.in/INV-2026-040,Corporate Travel
+INV-2026-041,NTPC Limited,accounts@ntpc.co.in,942000,2026-04-05,4,https://pay.tci.in/INV-2026-041,Corporate Travel
+INV-2026-042,Power Grid Corporation,finance@powergrid.in,678500,2026-04-08,4,https://pay.tci.in/INV-2026-042,MICE Package
+INV-2026-043,Bharat Heavy Electricals,payments@bhel.in,456000,2026-04-10,4,https://pay.tci.in/INV-2026-043,Leisure Travel
+INV-2026-044,Berger Paints India Ltd,finance@bergerpaints.com,321000,2026-04-07,4,https://pay.tci.in/INV-2026-044,Hotel Booking
+INV-2026-045,LTIMindtree Limited,payments@ltimindtree.com,756000,2026-04-06,4,https://pay.tci.in/INV-2026-045,Corporate Travel
+INV-2026-046,Oil & Natural Gas Corp,accounts@ongc.co.in,893500,2026-04-01,5,https://pay.tci.in/INV-2026-046,Corporate Travel
+INV-2026-047,Steel Authority of India,finance@sail.co.in,512000,2026-03-25,5,https://pay.tci.in/INV-2026-047,Fleet Management
+INV-2026-048,Adani Enterprises Ltd,accounts@adanienterprises.com,912500,2026-03-28,5,https://pay.tci.in/INV-2026-048,Fleet Management
+INV-2026-049,Mphasis Limited,finance@mphasis.com,443000,2026-03-22,5,https://pay.tci.in/INV-2026-049,MICE Package
+INV-2026-050,Persistent Systems Ltd,accounts@persistent.com,287500,2026-03-18,5,https://pay.tci.in/INV-2026-050,Corporate Travel
